@@ -20,7 +20,7 @@ x install bottom
 |------|-----:|-----:|-----:|------:|
 | Rust | 34,864 | 1,639 | 5,073 | 188 |
 | Json | 13,900 | 0 | 0 | 10 |
-| Toml | 691 | 497 | 233 | 57 |
+| Toml | 691 | 496 | 233 | 57 |
 | Yaml | 197 | 11 | 7 | 2 |
 | Python | 160 | 6 | 35 | 4 |
 
@@ -30,7 +30,7 @@ x install bottom
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/27 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
@@ -42,28 +42,28 @@ x install bottom
 
 ## 发布
 
-- **最新版本**: `nightly-a3e3dc4f-1795912713` (2026-11-01)
-- **最近提交**: 2026-11-29
+- **最新版本**: `nightly-7f0faeb3-1796086680` (2026-11-01)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 37 个
 
 ## 流行度
 
-- **Star**: 14,343 · **Fork**: 403 · **开放 issue**: 508 · **贡献者**: 94
+- **Star**: 14,382 · **Fork**: 403 · **开放 issue**: 509 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 74 · **已合并 PR**: 1668 · **开放 PR**: 8 · **已关闭 issue**: 427 · **开放 issue**: 81 · **提交数**: 2719
+- **发布数**: 74 · **已合并 PR**: 1669 · **开放 PR**: 7 · **已关闭 issue**: 427 · **开放 issue**: 82 · **提交数**: 2720
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 48 | 1 | 5 | 2 | 42 |
-| last60d | 2026-09-30 | 4 | 60 | 1 | 10 | 3 | 62 |
-| 90d | 2026-08-31 | 4 | 93 | 1 | 17 | 3 | 88 |
-| last180d | 2026-06-02 | 15 | 206 | 3 | 30 | 3 | 211 |
-| 360d | 2025-12-04 | 19 | 356 | 3 | 48 | 5 | 362 |
-| last720d | 2024-12-09 | 24 | 550 | 4 | 75 | 9 | 554 |
+| 30d | 2026-11-01 | 4 | 48 | 0 | 5 | 3 | 43 |
+| last60d | 2026-10-02 | 4 | 59 | 0 | 10 | 4 | 63 |
+| 90d | 2026-09-02 | 4 | 90 | 0 | 17 | 4 | 89 |
+| last180d | 2026-06-04 | 15 | 207 | 2 | 30 | 4 | 212 |
+| 360d | 2025-12-06 | 19 | 357 | 2 | 48 | 6 | 363 |
+| last720d | 2024-12-11 | 24 | 551 | 3 | 75 | 10 | 555 |
 
 ## Release 资产
 
@@ -116,4 +116,4 @@ bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:39:27Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:39:50Z._
