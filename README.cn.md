@@ -14,12 +14,12 @@ x install bottom
 
 ## 代码洞察
 
-合计: **50,717** 行代码（覆盖前 5 种语言、共 **263** 个文件）。
+合计: **50,958** 行代码（覆盖前 5 种语言、共 **263** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 35,517 | 1,680 | 5,190 | 190 |
-| Json | 13,906 | 0 | 0 | 10 |
+| Rust | 35,756 | 1,692 | 5,226 | 190 |
+| Json | 13,908 | 0 | 0 | 10 |
 | Toml | 697 | 496 | 233 | 57 |
 | Yaml | 197 | 11 | 7 | 2 |
 | Python | 160 | 6 | 35 | 4 |
@@ -42,28 +42,28 @@ x install bottom
 
 ## 发布
 
-- **最新版本**: `nightly-e77a6352-1796517449` (2026-11-01)
+- **最新版本**: `nightly-21cb7527-1796776518` (2026-11-01)
 - **最近提交**: 2026-12-08
 - **Release 含资产**: 37 个
 
 ## 流行度
 
-- **Star**: 14,513 · **Fork**: 412 · **开放 issue**: 510 · **贡献者**: 94
+- **Star**: 14,523 · **Fork**: 412 · **开放 issue**: 511 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 74 · **已合并 PR**: 1673 · **开放 PR**: 8 · **已关闭 issue**: 428 · **开放 issue**: 82 · **提交数**: 2724
+- **发布数**: 74 · **已合并 PR**: 1674 · **开放 PR**: 7 · **已关闭 issue**: 429 · **开放 issue**: 82 · **提交数**: 2725
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 43 | 1 | 4 | 3 | 35 |
-| last60d | 2026-10-09 | 4 | 63 | 1 | 10 | 4 | 67 |
-| 90d | 2026-09-09 | 4 | 86 | 1 | 16 | 4 | 87 |
-| last180d | 2026-06-11 | 15 | 210 | 2 | 31 | 4 | 215 |
-| 360d | 2025-12-13 | 19 | 359 | 3 | 49 | 5 | 364 |
-| last720d | 2024-12-18 | 24 | 555 | 4 | 75 | 10 | 559 |
+| 30d | 2026-11-09 | 3 | 41 | 0 | 4 | 4 | 36 |
+| last60d | 2026-10-10 | 4 | 64 | 0 | 10 | 5 | 68 |
+| 90d | 2026-09-10 | 4 | 85 | 0 | 16 | 5 | 88 |
+| last180d | 2026-06-12 | 15 | 211 | 1 | 31 | 5 | 216 |
+| 360d | 2025-12-14 | 19 | 359 | 2 | 49 | 6 | 365 |
+| last720d | 2024-12-19 | 24 | 556 | 3 | 75 | 11 | 560 |
 
 ## Release 资产
 
@@ -107,6 +107,23 @@ x install bottom
 | [completion.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.15.0/completion.tar.gz) | 7.8 KiB | `native/unknown` |
 | [manpage.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.15.0/manpage.tar.gz) | 3.4 KiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bottom) 上共有 **215** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**121** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.15.0+~0.1.0` | incorrect |
+| Debian 14 | `0.15.0+~0.1.0` | incorrect |
+| Debian 13 | `0.10.2+20250107` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.6` | ⚠️ outdated |
+| Arch | `0.15.0` | ✅ latest |
+| Homebrew | `0.15.0` | ✅ latest |
+| Nix unstable | `0.15.0` | ✅ latest |
+| Void | `0.12.3` | ⚠️ outdated |
+| Alpine edge | `0.15.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.15.0` | ✅ latest |
+
 ## 改进这些数据
 
 bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `bottom` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -116,4 +133,4 @@ bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T12:57:01Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:15:32Z._
