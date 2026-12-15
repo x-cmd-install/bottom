@@ -48,7 +48,7 @@ x install bottom
 
 ## 流行度
 
-- **Star**: 14,484 · **Fork**: 412 · **开放 issue**: 511 · **贡献者**: 94
+- **Star**: 14,409 · **Fork**: 413 · **开放 issue**: 511 · **贡献者**: 94
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install bottom
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 35 | 0 | 4 | 1 | 30 |
-| last60d | 2026-10-15 | 4 | 67 | 0 | 11 | 4 | 71 |
-| 90d | 2026-09-15 | 4 | 84 | 0 | 17 | 4 | 84 |
-| last180d | 2026-06-17 | 15 | 213 | 1 | 32 | 4 | 202 |
-| 360d | 2025-12-19 | 19 | 360 | 2 | 49 | 5 | 354 |
-| last720d | 2024-12-24 | 24 | 551 | 3 | 76 | 10 | 555 |
+| 30d | 2026-11-15 | 3 | 34 | 0 | 4 | 1 | 30 |
+| last60d | 2026-10-16 | 4 | 67 | 0 | 11 | 4 | 71 |
+| 90d | 2026-09-16 | 4 | 81 | 0 | 17 | 4 | 84 |
+| last180d | 2026-06-18 | 15 | 212 | 1 | 32 | 4 | 202 |
+| 360d | 2025-12-20 | 19 | 356 | 2 | 49 | 5 | 354 |
+| last720d | 2024-12-25 | 24 | 551 | 3 | 76 | 10 | 554 |
 
 ## Release 资产
 
@@ -107,23 +107,6 @@ x install bottom
 | [completion.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.15.0/completion.tar.gz) | 7.8 KiB | `native/unknown` |
 | [manpage.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.15.0/manpage.tar.gz) | 3.4 KiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/bottom) 上共有 **215** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**121** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.15.0+~0.1.0` | incorrect |
-| Debian 14 | `0.15.0+~0.1.0` | incorrect |
-| Debian 13 | `0.10.2+20250107` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.6` | ⚠️ outdated |
-| Arch | `0.15.0` | ✅ latest |
-| Homebrew | `0.15.0` | ✅ latest |
-| Nix unstable | `0.15.0` | ✅ latest |
-| Void | `0.12.3` | ⚠️ outdated |
-| Alpine edge | `0.15.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.15.0` | ✅ latest |
-
 ## 改进这些数据
 
 bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `bottom` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -133,4 +116,4 @@ bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:57:33Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:23:11Z._
