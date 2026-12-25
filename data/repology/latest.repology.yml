@@ -1,34 +1,9 @@
-- repo: crates_io
-  srcname: bottom
-  visiblename: bottom
-  version: 0.15.0
-  origversion: null
-  status: newest
-  summary: A customizable cross-platform graphical process/system monitor for the terminal. Supports Linux, macOS, and Windows.
-- repo: liguros_stable
-  srcname: sys-process/bottom
-  visiblename: sys-process/bottom
-  version: 0.10.2
-  origversion: 0.10.2-r1
-  status: outdated
-  summary: A graphical process/system monitor with a customizable interface
-  maintainers:
-    - randy@electronsweatshop.com
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - ISC
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-process
 - repo: aerynos
   srcname: bottom
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   licenses:
     - MIT
@@ -84,13 +59,6 @@
     - guddaff@protonmail.com
   licenses:
     - MIT
-- repo: chocolatey
-  binname: bottom
-  visiblename: bottom
-  version: 0.15.0
-  origversion: null
-  status: newest
-  summary: A customizable cross-platform graphical process/system monitor for the terminal.
 - repo: alpine_3_18
   subrepo: community
   srcname: bottom
@@ -501,7 +469,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Graphical process/system monitor with a customizable interface
   maintainers:
     - guddaff@protonmail.com
@@ -514,7 +482,7 @@
   visiblename: bottom-bash-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for bottom
   maintainers:
     - guddaff@protonmail.com
@@ -527,7 +495,7 @@
   visiblename: bottom-doc
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Graphical process/system monitor with a customizable interface (documentation)
   maintainers:
     - guddaff@protonmail.com
@@ -540,7 +508,7 @@
   visiblename: bottom-fish-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for bottom
   maintainers:
     - guddaff@protonmail.com
@@ -553,7 +521,7 @@
   visiblename: bottom-zsh-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for bottom
   maintainers:
     - guddaff@protonmail.com
@@ -566,7 +534,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Graphical process/system monitor with a customizable interface
   maintainers:
     - guddaff@protonmail.com
@@ -579,7 +547,7 @@
   visiblename: bottom-bash-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for bottom
   maintainers:
     - guddaff@protonmail.com
@@ -592,7 +560,7 @@
   visiblename: bottom-doc
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Graphical process/system monitor with a customizable interface (documentation)
   maintainers:
     - guddaff@protonmail.com
@@ -605,19 +573,10 @@
   visiblename: bottom-fish-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for bottom
   maintainers:
     - guddaff@protonmail.com
-  licenses:
-    - MIT
-- repo: chromebrew
-  srcname: bottom
-  visiblename: bottom
-  version: 0.15.0
-  origversion: null
-  status: newest
-  summary: Yet another cross-platform graphical process/system monitor.
   licenses:
     - MIT
 - repo: alpine_edge
@@ -627,7 +586,7 @@
   visiblename: bottom-zsh-completion
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for bottom
   maintainers:
     - guddaff@protonmail.com
@@ -657,7 +616,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-alt1
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   maintainers:
     - amakeenk@altlinux.org
@@ -671,7 +630,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Graphical process/system monitor
   maintainers:
     - fallback-mnt-aosc@repology
@@ -684,7 +643,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor
   licenses:
     - MIT
@@ -719,7 +678,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor
   licenses:
     - MIT
@@ -730,7 +689,7 @@
   visiblename: bottom-bashcomp
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor (bash completions)
   licenses:
     - MIT
@@ -741,7 +700,7 @@
   visiblename: bottom-doc
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor (documentation)
   licenses:
     - MIT
@@ -752,7 +711,7 @@
   visiblename: bottom-fishcomp
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor (fish completions)
   licenses:
     - MIT
@@ -763,7 +722,7 @@
   visiblename: bottom-man
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor (manual pages)
   licenses:
     - MIT
@@ -774,10 +733,33 @@
   visiblename: bottom-zshcomp
   version: 0.15.0
   origversion: 0.15.0-r0
-  status: newest
+  status: outdated
   summary: Process and system monitor (zsh completions)
   licenses:
     - MIT
+- repo: chocolatey
+  binname: bottom
+  visiblename: bottom
+  version: 0.15.0
+  origversion: null
+  status: outdated
+  summary: A customizable cross-platform graphical process/system monitor for the terminal.
+- repo: chromebrew
+  srcname: bottom
+  visiblename: bottom
+  version: 0.15.0
+  origversion: null
+  status: outdated
+  summary: Yet another cross-platform graphical process/system monitor.
+  licenses:
+    - MIT
+- repo: crates_io
+  srcname: bottom
+  visiblename: bottom
+  version: 0.15.0
+  origversion: null
+  status: outdated
+  summary: A customizable cross-platform graphical process/system monitor for the terminal. Supports Linux, macOS, and Windows.
 - repo: crux_37
   subrepo: contrib
   srcname: bottom
@@ -794,7 +776,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   maintainers:
     - tbier@posteo.de
@@ -819,7 +801,7 @@
   visiblename: btm
   version: 0.15.0+~0.1.0
   origversion: 0.15.0+ds+~0.1.0+ds-1
-  status: incorrect
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -832,7 +814,7 @@
   visiblename: btm
   version: 0.15.0+~0.1.0
   origversion: 0.15.0+ds+~0.1.0+ds-1
-  status: incorrect
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -845,7 +827,7 @@
   visiblename: btm
   version: 0.15.0+~0.1.0
   origversion: 0.15.0+ds+~0.1.0+ds-1
-  status: incorrect
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -856,7 +838,7 @@
   visiblename: sys-process/bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: A customizable cross-platform graphical system monitor for the terminal
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -867,8 +849,8 @@
   binname: bottom
   visiblename: sysutils/bottom
   version: 0.15.0
-  origversion: null
-  status: newest
+  origversion: 0.15.0_1
+  status: outdated
   summary: Graphical process and system monitor
   maintainers:
     - adamw@freebsd.org
@@ -892,27 +874,6 @@
     - Unicode-DFS-2016
   categories:
     - sys-process
-- repo: nix_stable_24_05
-  srcname: bottom
-  visiblename: bottom
-  version: 0.9.6
-  origversion: null
-  status: outdated
-  summary: A cross-platform graphical process/system monitor with a customizable interface
-  maintainers:
-    - nicolas@normie.dev
-    - figsoda@pm.me
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: bottom
-  visiblename: bottom
-  version: 0.11.4
-  origversion: 0.11.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: gentoo
   srcname: sys-process/bottom
   visiblename: sys-process/bottom
@@ -932,6 +893,30 @@
     - ZLIB
   categories:
     - sys-process
+- repo: nix_stable_24_05
+  srcname: bottom
+  visiblename: bottom
+  version: 0.9.6
+  origversion: null
+  status: outdated
+  summary: A cross-platform graphical process/system monitor with a customizable interface
+  maintainers:
+    - nicolas@normie.dev
+    - figsoda@pm.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: bottom
+  visiblename: bottom
+  version: 0.10.2
+  origversion: null
+  status: outdated
+  summary: Cross-platform graphical process/system monitor with a customizable interface
+  maintainers:
+    - nicolas@normie.dev
+    - figsoda@pm.me
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: sys-process/bottom
   visiblename: sys-process/bottom
@@ -964,7 +949,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
 - repo: homebrew
   srcname: bottom
@@ -981,7 +966,7 @@
   visiblename: btm
   version: 0.15.0+~0.1.0
   origversion: 0.15.0+ds+~0.1.0+ds-1
-  status: incorrect
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
@@ -995,6 +980,24 @@
   status: outdated
   maintainers:
     - jslick@gmail.com
+- repo: liguros_stable
+  srcname: sys-process/bottom
+  visiblename: sys-process/bottom
+  version: 0.10.2
+  origversion: 0.10.2-r1
+  status: outdated
+  summary: A graphical process/system monitor with a customizable interface
+  maintainers:
+    - randy@electronsweatshop.com
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - ISC
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-process
 - repo: liguros_stable
   srcname: sys-process/bottom
   visiblename: sys-process/bottom
@@ -1013,18 +1016,6 @@
     - Unicode-DFS-2016
   categories:
     - sys-process
-- repo: nix_stable_24_11
-  srcname: bottom
-  visiblename: bottom
-  version: 0.10.2
-  origversion: null
-  status: outdated
-  summary: Cross-platform graphical process/system monitor with a customizable interface
-  maintainers:
-    - nicolas@normie.dev
-    - figsoda@pm.me
-  licenses:
-    - MIT
 - repo: nix_stable_25_05
   srcname: bottom
   visiblename: bottom
@@ -1042,6 +1033,18 @@
   srcname: bottom
   visiblename: bottom
   version: 0.12.2
+  origversion: null
+  status: outdated
+  summary: Cross-platform graphical process/system monitor with a customizable interface
+  maintainers:
+    - nicolas@normie.dev
+    - gutyina.gergo.2@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: bottom
+  visiblename: bottom
+  version: 0.14.2
   origversion: null
   status: outdated
   summary: Cross-platform graphical process/system monitor with a customizable interface
@@ -1112,7 +1115,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   maintainers:
     - herbygillot@github
@@ -1127,7 +1130,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor
   licenses:
     - MIT
@@ -1138,7 +1141,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor
   licenses:
     - MIT
@@ -1149,7 +1152,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor
   licenses:
     - MIT
@@ -1159,7 +1162,7 @@
   visiblename: mingw-w64-clang-x86_64-bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor (mingw-w64)
   licenses:
     - spdx:MIT
@@ -1169,7 +1172,7 @@
   visiblename: mingw-w64-clang-aarch64-bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor (mingw-w64)
   licenses:
     - spdx:MIT
@@ -1179,49 +1182,16 @@
   visiblename: mingw-w64-ucrt-x86_64-bottom
   version: 0.15.0
   origversion: 0.15.0-1
-  status: newest
+  status: outdated
   summary: A graphical process/system monitor (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: bottom
-  visiblename: bottom
-  version: 0.11.3
-  origversion: 0.11.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: terra_40
-  srcname: rust-bottom
-  binname: rust-bottom-debugsource
-  visiblename: rust-bottom-debugsource
-  version: 0.10.2
-  origversion: 0.10.2-1.fc40
-  status: outdated
-  summary: Debug sources for package rust-bottom
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: nix_stable_26_05
-  srcname: bottom
-  visiblename: bottom
-  version: 0.14.2
-  origversion: null
-  status: outdated
-  summary: Cross-platform graphical process/system monitor with a customizable interface
-  maintainers:
-    - nicolas@normie.dev
-    - gutyina.gergo.2@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_11
   srcname: bottom
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform graphical process/system monitor with a customizable interface
   maintainers:
     - nicolas@normie.dev
@@ -1233,7 +1203,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Cross-platform graphical process/system monitor with a customizable interface
   maintainers:
     - nicolas@normie.dev
@@ -1273,8 +1243,8 @@
     - bottom-debugsource
   visiblename: bottom
   version: 0.15.0
-  origversion: 0.15.0-1.1
-  status: newest
+  origversion: 0.15.0-1.2
+  status: outdated
   summary: Yet another graphical process/system monitor
   licenses:
     - Apache-2.0 AND MIT
@@ -1417,7 +1387,7 @@
   subrepo: main
   binname: bottom
   visiblename: bottom
-  version: 0.15.0
+  version: 0.16.0
   origversion: null
   status: newest
   licenses:
@@ -1426,67 +1396,11 @@
   subrepo: versions
   binname: bottom-nightly
   visiblename: bottom-nightly
-  version: 20261214-6d799b5d-1797208941
+  version: 20261224-1181776d-1798072445
   origversion: null
   status: incorrect
   licenses:
     - MIT
-- repo: terra_41
-  srcname: rust-bottom
-  binname: bottom-zsh-completion
-  visiblename: bottom-zsh-completion
-  version: 0.11.1
-  origversion: 0.11.1-1.fc41
-  status: outdated
-  summary: Zsh completion for bottom
-  maintainers:
-    - git@ben.woods.am
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: rust-bottom
-  binname: rust-bottom+battery-devel
-  visiblename: rust-bottom+battery-devel
-  version: 0.11.1
-  origversion: 0.11.1-1.fc41
-  status: outdated
-  summary: Zsh completion for bottom
-  maintainers:
-    - git@ben.woods.am
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: rust-bottom
-  binname: rust-bottom+default-devel
-  visiblename: rust-bottom+default-devel
-  version: 0.11.1
-  origversion: 0.11.1-1.fc41
-  status: outdated
-  summary: Zsh completion for bottom
-  maintainers:
-    - git@ben.woods.am
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: rust-bottom
-  binname: rust-bottom+deploy-devel
-  visiblename: rust-bottom+deploy-devel
-  version: 0.11.1
-  origversion: 0.11.1-1.fc41
-  status: outdated
-  summary: Zsh completion for bottom
-  maintainers:
-    - git@ben.woods.am
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: slackbuilds
   srcname: system/bottom
   visiblename: system/bottom
@@ -1503,7 +1417,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor.
   maintainers:
     - maddock.evan@vivaldi.net
@@ -1511,13 +1425,22 @@
     - MIT
   categories:
     - system.utils
+- repo: wakemeops
+  subrepo: terminal
+  binname: bottom
+  visiblename: bottom
+  version: 0.12.0
+  origversion: 0.12.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: solus
   srcname: bottom
   binname: bottom-dbginfo
   visiblename: bottom-dbginfo
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for bottom
   maintainers:
     - maddock.evan@vivaldi.net
@@ -1530,7 +1453,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   maintainers:
     - rene@exactco.de
@@ -1606,6 +1529,18 @@
     - MIT
   categories:
     - Development/Debug
+- repo: terra_40
+  srcname: rust-bottom
+  binname: rust-bottom-debugsource
+  visiblename: rust-bottom-debugsource
+  version: 0.10.2
+  origversion: 0.10.2-1.fc40
+  status: outdated
+  summary: Debug sources for package rust-bottom
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
 - repo: terra_41
   srcname: rust-bottom
   binname: bottom
@@ -1650,6 +1585,20 @@
     - Unspecified
 - repo: terra_41
   srcname: rust-bottom
+  binname: rust-bottom+logging-devel
+  visiblename: rust-bottom+logging-devel
+  version: 0.11.1
+  origversion: 0.11.1-1.fc41
+  status: outdated
+  summary: Zsh completion for bottom
+  maintainers:
+    - git@ben.woods.am
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-bottom
   binname: bottom-debuginfo
   visiblename: bottom-debuginfo
   version: 0.11.1
@@ -1684,6 +1633,62 @@
   origversion: 0.11.1-1.fc41
   status: outdated
   summary: Fish completion for bottom
+  maintainers:
+    - git@ben.woods.am
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-bottom
+  binname: bottom-zsh-completion
+  visiblename: bottom-zsh-completion
+  version: 0.11.1
+  origversion: 0.11.1-1.fc41
+  status: outdated
+  summary: Zsh completion for bottom
+  maintainers:
+    - git@ben.woods.am
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-bottom
+  binname: rust-bottom+battery-devel
+  visiblename: rust-bottom+battery-devel
+  version: 0.11.1
+  origversion: 0.11.1-1.fc41
+  status: outdated
+  summary: Zsh completion for bottom
+  maintainers:
+    - git@ben.woods.am
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-bottom
+  binname: rust-bottom+default-devel
+  visiblename: rust-bottom+default-devel
+  version: 0.11.1
+  origversion: 0.11.1-1.fc41
+  status: outdated
+  summary: Zsh completion for bottom
+  maintainers:
+    - git@ben.woods.am
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_41
+  srcname: rust-bottom
+  binname: rust-bottom+deploy-devel
+  visiblename: rust-bottom+deploy-devel
+  version: 0.11.1
+  origversion: 0.11.1-1.fc41
+  status: outdated
+  summary: Zsh completion for bottom
   maintainers:
     - git@ben.woods.am
   licenses:
@@ -1746,20 +1751,15 @@
     - MIT
   categories:
     - Unspecified
-- repo: terra_41
-  srcname: rust-bottom
-  binname: rust-bottom+logging-devel
-  visiblename: rust-bottom+logging-devel
-  version: 0.11.1
-  origversion: 0.11.1-1.fc41
-  status: outdated
-  summary: Zsh completion for bottom
+- repo: wakemeops
+  subrepo: terminal
+  binname: bottom
+  visiblename: bottom
+  version: 0.14.6
+  origversion: 0.14.6-1~ops2deb
+  status: legacy
   maintainers:
-    - git@ben.woods.am
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+    - ops2deb@upciti.com
 - repo: terra_41
   srcname: rust-bottom
   binname: rust-bottom+nvidia-devel
@@ -2208,15 +2208,6 @@
     - MIT
   categories:
     - Development/Debug
-- repo: wakemeops
-  subrepo: terminal
-  binname: bottom
-  visiblename: bottom
-  version: 0.12.0
-  origversion: 0.12.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: terra_rawhide
   srcname: rust-bottom
   binname: rust-bottom-debugsource
@@ -2347,18 +2338,42 @@
   visiblename: btm
   version: 0.15.0+~0.1.0
   origversion: 0.15.0+ds+~0.1.0+ds-1
-  status: incorrect
+  status: outdated
   maintainers:
     - dr@jones.dk
   categories:
     - universe/misc
+- repo: vaur
+  srcname: bottom-git
+  binname: bottom-git
+  visiblename: bottom-git
+  version: 0.4.3.791.g3ffa437
+  origversion: 0.4.3.791.g3ffa437-1
+  status: rolling
+  summary: Yet another cross-platform graphical process/system monitor
+  maintainers:
+    - wcasanova@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: bottom-nightly-bin
+  binname: bottom-nightly-bin
+  visiblename: bottom-nightly-bin
+  version: "2022_11_17"
+  origversion: 2022_11_17-1
+  status: incorrect
+  summary: Yet another cross-platform graphical process/system monitor
+  maintainers:
+    - raspberry1111@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: bottom
   binname: bottom
   visiblename: bottom
-  version: 0.12.3
-  origversion: 0.12.3_1
+  version: 0.15.0
+  origversion: 0.15.0_1
   status: outdated
   summary: Yet another cross-platform graphical process/system monitor
   maintainers:
@@ -2371,7 +2386,7 @@
   visiblename: bottom
   version: 0.15.0
   origversion: 0.15.0-1~ops2deb
-  status: newest
+  status: outdated
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -2398,15 +2413,6 @@
   visiblename: bottom
   version: 0.14.7
   origversion: 0.14.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: bottom
-  visiblename: bottom
-  version: 0.14.6
-  origversion: 0.14.6-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -2497,6 +2503,24 @@
   visiblename: bottom
   version: 0.12.1
   origversion: 0.12.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: bottom
+  visiblename: bottom
+  version: 0.11.4
+  origversion: 0.11.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: bottom
+  visiblename: bottom
+  version: 0.11.3
+  origversion: 0.11.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
