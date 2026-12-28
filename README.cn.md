@@ -48,22 +48,22 @@ x install bottom
 
 ## 流行度
 
-- **Star**: 14,467 · **Fork**: 415 · **开放 issue**: 524 · **贡献者**: 94
+- **Star**: 14,477 · **Fork**: 415 · **开放 issue**: 525 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 76 · **已合并 PR**: 1701 · **开放 PR**: 9 · **已关闭 issue**: 439 · **开放 issue**: 85 · **提交数**: 2752
+- **发布数**: 76 · **已合并 PR**: 1701 · **开放 PR**: 9 · **已关闭 issue**: 439 · **开放 issue**: 86 · **提交数**: 2752
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 5 | 37 | 4 | 9 | 7 | 42 |
-| last60d | 2026-10-28 | 6 | 85 | 4 | 14 | 9 | 90 |
-| 90d | 2026-09-28 | 6 | 97 | 4 | 19 | 10 | 102 |
-| last180d | 2026-06-30 | 13 | 207 | 5 | 35 | 10 | 213 |
-| 360d | 2026-01-01 | 18 | 346 | 6 | 53 | 11 | 350 |
-| last720d | 2025-01-06 | 26 | 574 | 7 | 82 | 16 | 578 |
+| 30d | 2026-11-28 | 5 | 33 | 4 | 9 | 8 | 31 |
+| last60d | 2026-10-29 | 6 | 83 | 4 | 14 | 10 | 77 |
+| 90d | 2026-09-29 | 6 | 94 | 4 | 19 | 11 | 95 |
+| last180d | 2026-07-01 | 13 | 206 | 5 | 35 | 11 | 203 |
+| 360d | 2026-01-02 | 17 | 346 | 6 | 53 | 12 | 347 |
+| last720d | 2025-01-07 | 26 | 571 | 7 | 82 | 17 | 578 |
 
 ## Release 资产
 
@@ -107,6 +107,23 @@ x install bottom
 | [completion.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/completion.tar.gz) | 8.2 KiB | `native/unknown` |
 | [manpage.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/manpage.tar.gz) | 3.9 KiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/bottom) 上共有 **218** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**154** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.15.0+~0.1.0` | ⚠️ outdated |
+| Debian 14 | `0.15.0+~0.1.0` | ⚠️ outdated |
+| Debian 13 | `0.10.2+20250107` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.6` | ⚠️ outdated |
+| Arch | `0.16.1` | ✅ latest |
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.15.0` | ⚠️ outdated |
+| Void | `0.15.0` | ⚠️ outdated |
+| Alpine edge | `0.15.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `bottom` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -116,4 +133,4 @@ bottom 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:36:33Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:09:51Z._

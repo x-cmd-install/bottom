@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,467 · **Forks**: 415 · **Open issues**: 524 · **Contributors**: 94
+- **Stars**: 14,477 · **Forks**: 415 · **Open issues**: 525 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 1701 · **Open PRs**: 9 · **Closed issues**: 439 · **Open issues**: 85 · **Commits**: 2752
+- **Releases**: 76 · **Merged PRs**: 1701 · **Open PRs**: 9 · **Closed issues**: 439 · **Open issues**: 86 · **Commits**: 2752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 5 | 37 | 4 | 9 | 7 | 42 |
-| last60d | 2026-10-28 | 6 | 85 | 4 | 14 | 9 | 90 |
-| 90d | 2026-09-28 | 6 | 97 | 4 | 19 | 10 | 102 |
-| last180d | 2026-06-30 | 13 | 207 | 5 | 35 | 10 | 213 |
-| 360d | 2026-01-01 | 18 | 346 | 6 | 53 | 11 | 350 |
-| last720d | 2025-01-06 | 26 | 574 | 7 | 82 | 16 | 578 |
+| 30d | 2026-11-28 | 5 | 33 | 4 | 9 | 8 | 31 |
+| last60d | 2026-10-29 | 6 | 83 | 4 | 14 | 10 | 77 |
+| 90d | 2026-09-29 | 6 | 94 | 4 | 19 | 11 | 95 |
+| last180d | 2026-07-01 | 13 | 206 | 5 | 35 | 11 | 203 |
+| 360d | 2026-01-02 | 17 | 346 | 6 | 53 | 12 | 347 |
+| last720d | 2025-01-07 | 26 | 571 | 7 | 82 | 17 | 578 |
 
 ## Release assets
 
@@ -107,6 +107,23 @@ Lowest-scoring checks:
 | [completion.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/completion.tar.gz) | 8.2 KiB | `native/unknown` |
 | [manpage.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/manpage.tar.gz) | 3.9 KiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **218** distros on [repology.org](https://repology.org/project/bottom). **14** are ✅ on the latest upstream release, **154** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.15.0+~0.1.0` | ⚠️ outdated |
+| Debian 14 | `0.15.0+~0.1.0` | ⚠️ outdated |
+| Debian 13 | `0.10.2+20250107` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.6` | ⚠️ outdated |
+| Arch | `0.16.1` | ✅ latest |
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.15.0` | ⚠️ outdated |
+| Void | `0.15.0` | ⚠️ outdated |
+| Alpine edge | `0.15.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for bottom lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bottom` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -116,4 +133,4 @@ Install metadata for bottom lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:36:32Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:09:50Z._
