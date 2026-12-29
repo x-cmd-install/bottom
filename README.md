@@ -14,11 +14,11 @@ x install bottom
 
 ## Code insight
 
-Total: **54,241** lines of code across **264** files in the top 5 languages.
+Total: **54,248** lines of code across **264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 37,052 | 1,691 | 5,356 | 190 |
+| Rust | 37,059 | 1,691 | 5,356 | 190 |
 | Json | 15,894 | 0 | 0 | 11 |
 | Toml | 698 | 500 | 234 | 57 |
 | Yaml | 197 | 12 | 7 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly-3b04192e-1798245229` (2026-12-25)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-29
 - **Assets in release**: 37
 
 ## Popularity
 
-- **Stars**: 14,477 · **Forks**: 415 · **Open issues**: 525 · **Contributors**: 94
+- **Stars**: 14,482 · **Forks**: 416 · **Open issues**: 525 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 1701 · **Open PRs**: 9 · **Closed issues**: 439 · **Open issues**: 86 · **Commits**: 2752
+- **Releases**: 76 · **Merged PRs**: 1702 · **Open PRs**: 9 · **Closed issues**: 440 · **Open issues**: 85 · **Commits**: 2753
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 33 | 4 | 9 | 8 | 31 |
-| last60d | 2026-10-29 | 6 | 83 | 4 | 14 | 10 | 77 |
-| 90d | 2026-09-29 | 6 | 94 | 4 | 19 | 11 | 95 |
-| last180d | 2026-07-01 | 13 | 206 | 5 | 35 | 11 | 203 |
-| 360d | 2026-01-02 | 17 | 346 | 6 | 53 | 12 | 347 |
-| last720d | 2025-01-07 | 26 | 571 | 7 | 82 | 17 | 578 |
+| 30d | 2026-11-29 | 5 | 33 | 4 | 10 | 7 | 32 |
+| last60d | 2026-10-30 | 6 | 82 | 4 | 15 | 9 | 78 |
+| 90d | 2026-09-30 | 6 | 94 | 4 | 20 | 10 | 96 |
+| last180d | 2026-07-02 | 13 | 206 | 5 | 36 | 10 | 204 |
+| 360d | 2026-01-03 | 17 | 347 | 6 | 54 | 11 | 348 |
+| last720d | 2025-01-08 | 26 | 572 | 7 | 83 | 16 | 576 |
 
 ## Release assets
 
@@ -107,23 +107,6 @@ Lowest-scoring checks:
 | [completion.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/completion.tar.gz) | 8.2 KiB | `native/unknown` |
 | [manpage.tar.gz](https://github.com/ClementTsang/bottom/releases/download/0.16.1/manpage.tar.gz) | 3.9 KiB | `native/unknown` |
 
-## Distribution status
-
-Reported by **218** distros on [repology.org](https://repology.org/project/bottom). **14** are ✅ on the latest upstream release, **154** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.15.0+~0.1.0` | ⚠️ outdated |
-| Debian 14 | `0.15.0+~0.1.0` | ⚠️ outdated |
-| Debian 13 | `0.10.2+20250107` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.6` | ⚠️ outdated |
-| Arch | `0.16.1` | ✅ latest |
-| Homebrew | `0.16.1` | ✅ latest |
-| Nix unstable | `0.15.0` | ⚠️ outdated |
-| Void | `0.15.0` | ⚠️ outdated |
-| Alpine edge | `0.15.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.15.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for bottom lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `bottom` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -133,4 +116,4 @@ Install metadata for bottom lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:09:50Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:49Z._
