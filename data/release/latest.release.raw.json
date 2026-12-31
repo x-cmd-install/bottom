@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1757927,
       "digest": "sha256:c6178ac087d6f2b54e4011a86c59a22b3acabbbe0542d94c1a32d48cddc92a37",
-      "download_count": 54,
+      "download_count": 62,
       "created_at": "2026-12-25T21:01:55Z",
       "updated_at": "2026-12-25T21:01:55Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom-0.16.1-1.x86_64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1828971,
       "digest": "sha256:819af92c9e870c2c36329a95e5410477ea2a5b998756e6b61be721e2d3d42a29",
-      "download_count": 36,
+      "download_count": 38,
       "created_at": "2026-12-25T21:01:55Z",
       "updated_at": "2026-12-25T21:01:56Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom-musl-0.16.1-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1672212,
       "digest": "sha256:92612a2662b676dbbc4004b8a349bcde4a333e96aeaab6a17f04b364c6a54931",
-      "download_count": 85,
+      "download_count": 99,
       "created_at": "2026-12-25T21:01:55Z",
       "updated_at": "2026-12-25T21:01:56Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom-musl_0.16.1-1_amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1401236,
       "digest": "sha256:5bf9a26933dd99aa92bb635c82d7b2db866852c21c7f17d918e4d0b27f5ce7d3",
-      "download_count": 35,
+      "download_count": 38,
       "created_at": "2026-12-25T21:01:55Z",
       "updated_at": "2026-12-25T21:01:55Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom-musl_0.16.1-1_arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1479184,
       "digest": "sha256:1407d698c6afe5d9522abf04bdfd3e0834633f29e1c0d84843ae88b9e7198643",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-12-25T21:01:55Z",
       "updated_at": "2026-12-25T21:01:55Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom-musl_0.16.1-1_armhf.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 281,
       "digest": "sha256:96cf910d1a179f6a1112eded1cb9834f9cbcb29ef837ea07bd328d1ff9558340",
-      "download_count": 24,
+      "download_count": 28,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:56Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom.desktop"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1615000,
       "digest": "sha256:9e5a810b2d63b79a85803650308ac075ef81447e44a4b09ec0cfd0975dace039",
-      "download_count": 201,
+      "download_count": 234,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:56Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_amd64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1372808,
       "digest": "sha256:6292bf7a61ec7e77a0ca53b02486f40030deff4851f6fc5867d38b0de96271e4",
-      "download_count": 68,
+      "download_count": 81,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:57Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_arm64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1443180,
       "digest": "sha256:3f155b3e7a61c68c78c960277576c90b08c06481bc5cce31840901e958fd4aa5",
-      "download_count": 34,
+      "download_count": 36,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:57Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_0.16.1-1_armhf.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1893201,
       "digest": "sha256:9bd941113c315444957d1b672214841ec5b28f7ce1929f7d515e33f051ae3580",
-      "download_count": 689,
+      "download_count": 793,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:57Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-apple-darwin.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1803641,
       "digest": "sha256:6a0ee5fc5b24265e6f9a3e35f3c63f5eff5dbb8204840b463b81ece61d5822f6",
-      "download_count": 26,
+      "download_count": 28,
       "created_at": "2026-12-25T21:01:56Z",
       "updated_at": "2026-12-25T21:01:57Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-linux-android.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1823418,
       "digest": "sha256:14205e727613b1a5aa0976aa39ea109d464966262045df7129fa40fd4031a654",
-      "download_count": 23,
+      "download_count": 27,
       "created_at": "2026-12-25T21:01:57Z",
       "updated_at": "2026-12-25T21:01:57Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-pc-windows-gnullvm.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1873785,
       "digest": "sha256:a3cdb68d5dc82ed83275201e298958a791794fbb564b6de9d31c6a6fca4a477b",
-      "download_count": 54,
+      "download_count": 64,
       "created_at": "2026-12-25T21:01:57Z",
       "updated_at": "2026-12-25T21:01:58Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2013752,
       "digest": "sha256:0db49818f061daaf60883c22a3af9005d1a7cf7297130f0c6c3d326d1c274f7b",
-      "download_count": 525,
+      "download_count": 778,
       "created_at": "2026-12-25T21:01:57Z",
       "updated_at": "2026-12-25T21:01:58Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-gnu.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2033662,
       "digest": "sha256:acd6f7ffcc717c5b1d701c64cfd07069998def4fc424b7213e242869c7ce1c56",
-      "download_count": 165,
+      "download_count": 197,
       "created_at": "2026-12-25T21:01:57Z",
       "updated_at": "2026-12-25T21:01:59Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-musl.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 1822720,
       "digest": "sha256:8ed62131b06d55be0588c3f942194b773934c608c3f08dccb18427000c965bed",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-25T21:01:58Z",
       "updated_at": "2026-12-25T21:02:01Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64_gnullvm_installer.msi"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1863680,
       "digest": "sha256:312e74834bb5daab00a3e62a8f96fadef73dcd2544bedfd8484ccbc849d66a05",
-      "download_count": 123,
+      "download_count": 138,
       "created_at": "2026-12-25T21:01:58Z",
       "updated_at": "2026-12-25T21:01:59Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64_installer.msi"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2107502,
       "digest": "sha256:a4b1b4b8ab3e3304b9be0c4e02d188f3602f3ebd120f2adeda6ee03304e33a50",
-      "download_count": 37,
+      "download_count": 40,
       "created_at": "2026-12-25T21:01:58Z",
       "updated_at": "2026-12-25T21:01:59Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_armv7-unknown-linux-gnueabihf.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2136731,
       "digest": "sha256:dd0d5c8a6c82ecd18797c08cfbddcf1601720f89737e8ce33fbca01f0dce290b",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-25T21:01:58Z",
       "updated_at": "2026-12-25T21:01:59Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_armv7-unknown-linux-musleabihf.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1961820,
       "digest": "sha256:f304654b2a49e85c38b884afd619ab863def63711ed334bda97ffa6eb4299539",
-      "download_count": 53,
+      "download_count": 63,
       "created_at": "2026-12-25T21:01:59Z",
       "updated_at": "2026-12-25T21:02:00Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_i686-pc-windows-msvc.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2246359,
       "digest": "sha256:d11182a18ba960b8bdfda2c1284e57fa7c5285caa1712bb9d14dd484c24d8937",
-      "download_count": 24,
+      "download_count": 27,
       "created_at": "2026-12-25T21:01:59Z",
       "updated_at": "2026-12-25T21:02:00Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_i686-unknown-linux-gnu.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2227160,
       "digest": "sha256:002c2e82104ac0e7b0a31c94363d281a438dac2e35ed634bb2bf97b4e1d79c54",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-12-25T21:02:00Z",
       "updated_at": "2026-12-25T21:02:01Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_i686-unknown-linux-musl.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2090004,
       "digest": "sha256:b88e1a3f4761d8a4d0137be7c36323645efad2a640bdece9664d67a5ed1f572d",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-25T21:02:00Z",
       "updated_at": "2026-12-25T21:02:01Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_loongarch64-unknown-linux-gnu.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2334031,
       "digest": "sha256:f8618b8aabe045f1e5861db15fb848938be2ca2c5aafc2bbb90dedc3afef6336",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-25T21:02:00Z",
       "updated_at": "2026-12-25T21:02:04Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_powerpc64le-unknown-linux-gnu.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 2155814,
       "digest": "sha256:35b2f82af0e5f3a157b925a5064de31e7b74dc347abfa58dd005ceee436711ec",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-25T21:02:01Z",
       "updated_at": "2026-12-25T21:02:01Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_riscv64gc-unknown-linux-gnu.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 2062722,
       "digest": "sha256:ba0f9b0b8322ea5fe0163c5007a1b267a42ad5d0b7f272513c4069a174ed5a2b",
-      "download_count": 187,
+      "download_count": 210,
       "created_at": "2026-12-25T21:02:01Z",
       "updated_at": "2026-12-25T21:02:02Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-apple-darwin.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1968429,
       "digest": "sha256:fdb162e98ead2dea575fd6af3bfc6e86d7827b9fda0d657cc51dafa9b63778d3",
-      "download_count": 73,
+      "download_count": 85,
       "created_at": "2026-12-25T21:02:01Z",
       "updated_at": "2026-12-25T21:02:02Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-gnu.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 2105776,
       "digest": "sha256:f6cdb5cff471340a28ed4e9b0b770b3bcda0940a579b6dc5b8e42b49b454d0f9",
-      "download_count": 2041,
+      "download_count": 2358,
       "created_at": "2026-12-25T21:02:02Z",
       "updated_at": "2026-12-25T21:02:02Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-msvc.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 2132841,
       "digest": "sha256:ad1dadbfb18a6e90ad92a8c02045dbf1582801bef322f6786e4c40350a420e1e",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-25T21:02:02Z",
       "updated_at": "2026-12-25T21:02:02Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-freebsd.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 2215371,
       "digest": "sha256:e56f09ace4e094f87babc16c2a301af26bdbc5265a6bf9610a34d1bd085eaf8f",
-      "download_count": 260,
+      "download_count": 278,
       "created_at": "2026-12-25T21:02:02Z",
       "updated_at": "2026-12-25T21:02:03Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-gnu-2-17.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 2205772,
       "digest": "sha256:7e0b3307950d458a97dd0a764a1c9a9427d61eb43d8e314e092059149f325b16",
-      "download_count": 4252,
+      "download_count": 5708,
       "created_at": "2026-12-25T21:02:02Z",
       "updated_at": "2026-12-25T21:02:03Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-gnu.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 2280715,
       "digest": "sha256:fcb1170a90dd45e267eba4f6c886153439280dba60dbc6f5fdff289d887f2cb1",
-      "download_count": 622,
+      "download_count": 723,
       "created_at": "2026-12-25T21:02:02Z",
       "updated_at": "2026-12-25T21:02:03Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-musl.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 2101736,
       "digest": "sha256:51b37e4ed4bad148da2bc75a860877cf34e2a77e89bfbd563448aa043a193e1f",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-25T21:02:03Z",
       "updated_at": "2026-12-25T21:02:04Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-netbsd.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 2064384,
       "digest": "sha256:76a549f7388eb1856ae19035523a2f531817ba7415397c3b6911fe0ae624cf01",
-      "download_count": 1704,
+      "download_count": 1968,
       "created_at": "2026-12-25T21:02:03Z",
       "updated_at": "2026-12-25T21:02:04Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64_installer.msi"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 2451,
       "digest": "sha256:cb545ec9d40b07d4ce9be502ae1fddde6bed11ea616dd69c3a6cbf208d0f25da",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-25T21:02:03Z",
       "updated_at": "2026-12-25T21:02:03Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/choco.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 8366,
       "digest": "sha256:ef156f52b3df6df0150bbf08ee40034e17bdd3e33a9fb918d58814af376d5be0",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-25T21:02:04Z",
       "updated_at": "2026-12-25T21:02:04Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/completion.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 3959,
       "digest": "sha256:c4a4ebff98bfbf985ea73ebd8f8044d6b441e6856bb77fa0c1417e79349f7bce",
-      "download_count": 97,
+      "download_count": 99,
       "created_at": "2026-12-25T21:02:04Z",
       "updated_at": "2026-12-25T21:02:04Z",
       "browser_download_url": "https://github.com/ClementTsang/bottom/releases/download/0.16.1/manpage.tar.gz"
