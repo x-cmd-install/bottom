@@ -14,11 +14,11 @@ x install bottom
 
 ## Code insight
 
-Total: **54,248** lines of code across **264** files in the top 5 languages.
+Total: **54,334** lines of code across **264** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 37,059 | 1,691 | 5,356 | 190 |
+| Rust | 37,145 | 1,691 | 5,356 | 190 |
 | Json | 15,894 | 0 | 0 | 11 |
 | Toml | 698 | 500 | 234 | 57 |
 | Yaml | 197 | 12 | 7 | 2 |
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `nightly-e18b8554-1798590818` (2026-12-25)
+- **Latest**: `nightly-b13defe7-1798677151` (2026-12-25)
 - **Last commit**: 2026-12-30
 - **Assets in release**: 37
 
 ## Popularity
 
-- **Stars**: 14,489 · **Forks**: 417 · **Open issues**: 525 · **Contributors**: 94
+- **Stars**: 14,490 · **Forks**: 418 · **Open issues**: 525 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 1703 · **Open PRs**: 8 · **Closed issues**: 440 · **Open issues**: 85 · **Commits**: 2754
+- **Releases**: 76 · **Merged PRs**: 1704 · **Open PRs**: 9 · **Closed issues**: 440 · **Open issues**: 85 · **Commits**: 2755
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 34 | 3 | 10 | 6 | 33 |
-| last60d | 2026-10-31 | 6 | 82 | 3 | 15 | 9 | 79 |
-| 90d | 2026-10-01 | 6 | 94 | 3 | 20 | 10 | 97 |
-| last180d | 2026-07-03 | 12 | 207 | 4 | 36 | 10 | 205 |
-| 360d | 2026-01-04 | 17 | 347 | 5 | 54 | 11 | 349 |
-| last720d | 2025-01-09 | 26 | 573 | 6 | 83 | 16 | 577 |
+| 30d | 2026-12-01 | 5 | 35 | 4 | 10 | 6 | 34 |
+| last60d | 2026-11-01 | 6 | 83 | 4 | 15 | 9 | 80 |
+| 90d | 2026-10-02 | 6 | 94 | 4 | 20 | 10 | 98 |
+| last180d | 2026-07-04 | 12 | 207 | 5 | 36 | 10 | 206 |
+| 360d | 2026-01-05 | 17 | 345 | 6 | 54 | 11 | 350 |
+| last720d | 2025-01-10 | 26 | 574 | 7 | 83 | 16 | 578 |
 
 ## Release assets
 
@@ -116,4 +116,4 @@ Install metadata for bottom lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:09:03Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:23Z._
